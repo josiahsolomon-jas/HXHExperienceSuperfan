@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="images/hxh-logo.png" />
+    <title>HxH Experience</title>
+    <link rel="preload" href="" as="image" fetchpriority="high" />
+  </head>
+  <body>
+    <div class="top-row">
+      <div class="square" id="box1">
+        <div class="containers center-content">
+          <img
+            src="images/core-four-land.jpg"
+            onclick="groupChange1()"
+            id="corefour"
+            class="currentclick"
+          />
+        </div>
+        <div class="containers center-content">
+          <img
+            src="images/phantom-group-fixed.jpeg"
+            onclick="groupChange2()"
+            id="troupe"
+            class="clickable3"
+          />
+        </div>
+      </div>
+      <div class="square" id="box3">
+        <div class="containers center-content">
+          <img
+            src="images/ants-group-fixed.png"
+            onclick="groupChange3()"
+            id="ants"
+            class="clickable3"
+          />
+        </div>
+        <div class="containers center-content">
+          <img
+            src="images/Zoldyck-family-land.jpg"
+            onclick="groupChange4()"
+            id="family"
+            class="clickable3"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="rectangle1">
+        <div class="jar center-content">
+          <div class="mini center-content" id="slot1">
+            <img
+              src="images/gon-norm-bg.png"
+              id="characterslot1"
+              onclick="character1SlotChange()"
+              class="clickable4"
+            />
+          </div>
+          <div class="mini center-content" id="slot2">
+            <img
+              src="images/killua-norm-bg.png"
+              id="characterslot2"
+              onclick="character2SlotChange()"
+              class="clickable4"
+            />
+          </div>
+        </div>
+        <div class="jar center-content">
+          <div class="mini center-content" id="slot3">
+            <img
+              src="images/kurapika-norm-bg.png"
+              id="characterslot3"
+              onclick="character3SlotChange()"
+              class="clickable4"
+            />
+          </div>
+          <div class="mini center-content" id="slot4">
+            <img
+              src="images/leorio-norm-bg-cropped.png"
+              id="characterslot4"
+              onclick="character4SlotChange()"
+              class="clickable4"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="rectangle2 center-content">
+        <iframe
+          src="https://www.youtube.com/embed/NMMvLQu1xMQ?si=5BfFOwXexwxBbv0m"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          id="videoplayer"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- this is an audio file you can play using JavaScript -->
+    <audio src="sound/Sound-effect.wav" id="my-song"></audio>
+    <audio src="sound/Pop-Sound-Effects.wav" id="my-song2"></audio>
+    <script src="script.js"></script>
+    <script src="preload.js"></script>
+  </body>
+</html>

@@ -1,0 +1,204 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  display: block;
+  background-image: url("images/hxh-hxh-hxh.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+/* build your layout */
+.bottom-row {
+  height: 75%;
+  width: 100%;
+  display: flex;
+}
+
+.rectangle1 {
+  height: 100%;
+  width: 45%;
+  display: block;
+}
+
+.rectangle2 {
+  height: 100%;
+  width: 55%;
+}
+
+.top-row {
+  height: calc(25% - 15px);
+  width: 100%;
+  display: flex;
+
+  padding-top: 15px;
+}
+
+.square {
+  height: 100%;
+  width: 50%;
+  display: flex;
+}
+
+.containers {
+  height: 100%;
+  width: 50%;
+}
+
+.jar {
+  height: 50%;
+  width: 100%;
+  display: flex;
+}
+
+.mini {
+  height: 100%;
+  width: 50%;
+}
+
+/* this will make ALL <img> elements at most 100% of their PARENT! */
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+.mini img {
+  max-height: 90%;
+  max-width: 90%;
+}
+/* this class goes on the PARENT div of the image! */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.translucent {
+  opacity: 0.5;
+}
+
+#videoplayer {
+  width: 90%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+/* colors to see divs */
+.purple {
+  background-color: #523d64;
+}
+.green {
+  background-color: #85e21f;
+}
+.orange {
+  background-color: #da6339;
+}
+.gold {
+  background-color: #d3a047;
+}
+.yellow {
+  background-color: #ffeca7;
+}
+.black {
+  background-color: #000000;
+}
+.slate {
+  background-color: #1e171f;
+}
+.dark-grey {
+  background-color: #3a3b3c;
+}
+.light-grey {
+  background-color: #d3d3d3;
+}
+
+/* enhance the UX */
+/*
+img:hover {
+  cursor: pointer;
+}
+img:active {
+  transform: scale(0.95);
+}
+*/
+/* styles if the screen is 600px or less */
+@media only screen and (max-width: 600px) {
+  .bottom-row {
+    display: block;
+  }
+
+  .rectangle1 {
+    height: 50%;
+    width: 100%;
+  }
+
+  .rectangle2 {
+    height: 50%;
+    width: 100%;
+  }
+
+  .square {
+    height: 50%;
+    width: 100%;
+  }
+
+  .top-row {
+    display: block;
+  }
+}
+
+img.clickable3 {
+  display: block;
+  filter: drop-shadow(2px 3px 5px gray);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+/* HOVER */
+img.clickable3:hover {
+  cursor: pointer;
+  transform: translateY(-10px);
+  filter: drop-shadow(5px 12px 15px gray);
+}
+
+/* CLICK */
+img.clickable3:active {
+  transform: translateY(2px);
+  filter: drop-shadow(1px 2px 3px gray);
+}
+
+.clickable3 {
+  border: 3px solid transparent;
+  border-radius: 12px;
+  transition: 0.25s;
+}
+
+.clickable4:not(.transformed) {
+  filter: brightness(85%) drop-shadow(0px 3px 5px gray);
+  transition: 0.3s;
+}
+
+/* changes to the style when the user HOVERS */
+.clickable4:not(.transformed):hover {
+  cursor: pointer;
+  filter: brightness(110%) drop-shadow(0px 0px 12px rgb(255, 255, 255));
+  transform: scale(1.04);
+}
+
+/* changes to the style when the user CLICKS */
+.clickable4:not(.transformed):active {
+  transform: scale(0.95);
+  filter: brightness(120%) drop-shadow(0px 0px 20px rgb(255, 255, 255));
+}
+
+.currentclick {
+  transform: scale(0.85);
+  filter: brightness(50%) drop-shadow(0px 0px 20px rgb(255, 255, 255));
+  opacity: 0.7; /* Adjust between 0 (invisible) and 1 (solid) */
+}
+
+.transformed {
+  cursor: default;
+  transform: none;
+  /* Creates a crisp outline around the transparent PNG silhouette */
+  filter: drop-shadow(2px 0 0 rgb(255, 255, 255))
+    drop-shadow(-2px 0 0 rgb(255, 255, 255))
+    drop-shadow(0 2px 0 rgb(255, 255, 255))
+    drop-shadow(0 -2px 0 rgb(255, 255, 255));
+}
