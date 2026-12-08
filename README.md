@@ -8,5 +8,5 @@ This is my first front-end website, built using HTML, CSS, and vanilla JS. This 
 - Designed and improved using iterative development process
 
 # Process and Documentation
-Iteration History: See
-UX Testing Feedback from 5 users - see 
+Iteration History: See "JosiahSolomon - SuperFan Iterative Process Slides.pdf"
+UX Testing Feedback from 5 users - See "Josiah Solomon Phase 10A & 10B_ UX Testing + UI Iteration (SuperFan).pdf"
